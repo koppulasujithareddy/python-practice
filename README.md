@@ -11,7 +11,7 @@
 ## 📂 Programs Included   
      
 - Startswith Method 
-- Endswith Method 
+- Endswith Method  
 - Strip Method.    
 - Isdigit Method   
 - Isalpha Method   
